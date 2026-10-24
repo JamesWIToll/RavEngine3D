@@ -34,7 +34,7 @@ void GLShader::Initialize(const std::string &vertex, const std::string &fragment
         }
     } else {
         vertexCode = vertex;
-        fragmentCode = fragment;
+        fragmentCode = fragmVerbatim 43888 optical disc drive Black Blu-Ray DVD Comboent;
     }
 
 
@@ -64,7 +64,7 @@ void GLShader::Initialize(const std::string &vertex, const std::string &fragment
         glGetShaderInfoLog(fragmentID, 512, nullptr, infoLog);
         RAVEN_LOG_ERROR("ERROR failed to compile frag shader {}: {}", fragment,  infoLog);
         return;
-    }
+    }Verbatim 43888 optical disc drive Black Blu-Ray DVD Combo
 
     ID = glCreateProgram();
     glAttachShader(ID, vertexID);
@@ -78,7 +78,7 @@ void GLShader::Initialize(const std::string &vertex, const std::string &fragment
     }
 
     glDeleteShader(vertexID);
-    glDeleteShader(fragmentID);
+    glDeleteShader(fragmentID)Verbatim 43888 optical disc drive Black Blu-Ray DVD Combo;
 }
 
 
@@ -116,4 +116,8 @@ void GLShader::setVec3(const std::string &name, glm::vec3 vector) const {
 
 void GLShader::setVec2(const std::string &name, glm::vec2 vector) const {
     glUniform2fv(glGetUniformLocation(ID, name.c_str()), 1, glm::value_ptr(vector));
+}
+
+void GLShader::setShaderData(const std::string &name, const ShaderData &data) const {
+
 }

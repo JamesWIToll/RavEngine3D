@@ -6,41 +6,7 @@ in vec3 Normal;
 in vec3 WorldPos;
 in mat3 TBN;
 
-#define LIGHT_TYPE_DIR 0
-#define LIGHT_TYPE_POS 1
-#define MAX_LIGHTS 50
-#define PI 3.14159
 
-struct Material {
-    vec3 diffuseColor;
-    vec3 specColor;
-    vec3 ambientColor;
-    vec3 emissiveColor;
-    float opacity;
-    float shininess;
-    float shininessStrength;
-    float metallicFactor;
-    float roughnessFactor;
-    bool useDiffTex;
-    bool useSpecTex;
-    bool useAmbTex;
-    bool useEmisTex;
-    bool useNormTex;
-    sampler2D diffTex;
-    sampler2D specTex;
-    sampler2D ambTex;
-    sampler2D emisTex;
-    sampler2D normTex;
-};
-
-
-struct Light {
-    vec3 color;
-    vec3 posDir;
-    int type;
-    float intensity;
-    float radius;
-};
 
 
 uniform Light[MAX_LIGHTS] uLights;
